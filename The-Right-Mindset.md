@@ -4,3 +4,4 @@ Personally, I possess attributes of both mindsets. I read a lot growing up. I pl
 
 Conversely, I believe I also possess attributes of the growth mindset as well. I may become vexed when presented with an issue that I believe should be a non-issue for me, but it only incites me to keep striving to understand. I think that the biggest influence that helped promote this mindset was breakdancing. I was naturally very, very bad at it. I was initially frustrated that I couldn't seem to learn anything. But I kept at it, and started to see results. It didn't matter that I was naturally bad; I could just keep working at it and getting better! Eventually, I gave it up due to a complete aversion to the breakdancing culture and no small amount of minor injuries. However, that mindset stuck with me. With enough determination and effort, I could do anything.
 
+*[ ] 3. explains how you will apply this understanding to your experience at The Iron Yard
