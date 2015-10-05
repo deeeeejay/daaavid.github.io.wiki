@@ -1,5 +1,4 @@
-##The Growth Mindset
-###Active Development
+
 
  
 
