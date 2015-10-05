@@ -2,15 +2,5 @@
 
 Personally, I possess attributes of both mindsets. I read a lot growing up. I played the violin. I excelled in my classes. As a result, my parents would praise me for what they viewed as intelligence. This mindset stuck with me throughout school; I took any mediocre grade, any mistake in a violin piece as a personal affront. I eventually grew out of this mindset, but the adverse reaction to failure still remains. I tend quickly toward frustration when I do not understand something I believe that I _should_ understand. 
 
+Conversely, I believe I also possess attributes of the growth mindset as well. I may become vexed when presented with an issue that I believe should be a non-issue for me, but it only incites me to keep striving to understand. I think that the biggest influence that helped promote this mindset was breakdancing. I was naturally very, very bad at it. I was initially frustrated that I couldn't seem to learn anything. But I kept at it, and started to see results. It didn't matter that I was naturally bad; I could just keep working at it and getting better! Eventually, I gave it up due to a complete aversion to the breakdancing culture and no small amount of minor injuries. However, that mindset stuck with me. With enough determination and effort, I could do anything.
 
-
-summarizes the two mindsets and characteristics of each
-either describes a personal situation in which you experienced each mindset or describes which aspects of each mindset you recognize in yourself
-explains how you will apply this understanding to your experience at The Iron Yard
-
-fixed mindset vs growth mindset
-Not Yet grade
-innate, stagnant intelligence vs ever-evolving, developing intelligence
-"smart" vs "work"
-test of intelligence (fixed) vs an opportunity to learn (growth)
-effort as a threat vs learning opportunity
