@@ -17,3 +17,5 @@ Obviously, in fields such as coding and development, a growth mindset is invalua
 
 * [Revisits the Growth Mindset] (http://www.edweek.org/ew/articles/2015/09/23/carol-dweck-revisits-the-growth-mindset.html)
 * [Mindset Online] (http://mindsetonline.com/)
+
+_- Proofread by Jen Hamilton_
