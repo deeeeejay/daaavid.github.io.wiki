@@ -6,4 +6,14 @@ Conversely, I believe I also possess attributes of the growth mindset as well. I
 
 Obviously, in fields such as coding and development, a growth mindset is invaluable. One must match the fluidity of fields that are ever-evolving. In this specific course, I believe that such a adaptive mindset is synonymous with success. I'm determined to display the growth mindset here at the Iron Yard.
 
-_Needs sources_
+### Videos for Growth Mindsets
+
+* [_You can learn anything_ on Khan Academy](https://www.khanacademy.org/youcanlearnanything)
+* [_The Power of Yet_ by Dr. Carol Dweck on TED](https://www.ted.com/talks/carol_dweck_the_power_of_believing_that_you_can_improve)
+* [_Carol Dweck, Growth Mindsets and Motivation_ on TED-ed](http://ed.ted.com/on/UA77FlTc)
+
+
+### Additional Sources:
+
+* [Revisits the Growth Mindset] (http://www.edweek.org/ew/articles/2015/09/23/carol-dweck-revisits-the-growth-mindset.html)
+* [Mindset Online] (http://mindsetonline.com/)
